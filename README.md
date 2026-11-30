@@ -33,4 +33,4 @@
 ( ignore how shitty this readme is im too lazy to properly code it T_T)
 
 <p align=center>
- <p><a href="https://decomytree.top/invite/A553E7"><img width="256" height="320" alt="deco my tree" src="https://github.com/user-attachments/assets/617e6e82-d947-496d-9563-afc02e46e46e" /> deco my tree boi
+ <p><a href="https://decomytree.net/t/VQE2sY"><img width="256" height="320" alt="deco my tree" src="https://github.com/user-attachments/assets/617e6e82-d947-496d-9563-afc02e46e46e" /> deco my tree boi
